@@ -11,9 +11,7 @@ A Graph Neural Network (GNN)-based system that predicts adverse drug-drug intera
 - **Interactive Dashboard**: Streamlit-based UI with risk gauges, side effect tables, and network visualizations.
 
 ## Quick Start
-
 ### Step 1: Train the Model (Google Colab)
-
 1. Open [Google Colab](https://colab.research.google.com/)
 2. Upload `notebooks/GNN_Training_Colab.py` or paste its contents into Colab cells
 3. Set runtime to **GPU** (Runtime → Change runtime type → T4 GPU)
