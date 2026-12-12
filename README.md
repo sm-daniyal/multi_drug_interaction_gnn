@@ -77,3 +77,6 @@ User Input (Brand Names) → Resolver (RxNorm API) → Generic Ingredients
 1. Zitnik, M., Agrawal, M., & Leskovec, J. (2018). Modeling polypharmacy side effects with graph convolutional networks. *Bioinformatics*, 34(13), i457–i466.
 2. HODDI: Higher-Order Drug-Drug Interaction Dataset (TIML-Group/HODDI)
 3. KnowDDI: Accurate and Interpretable DDI Prediction (LARS-research/KnowDDI)
+
+
+Note:do not clone this yet the problem statement is under scrutiny yet and the archtecture still needs a enhancemnet (added privacy and a security layer)
